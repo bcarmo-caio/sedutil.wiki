@@ -21,6 +21,6 @@ look at the query output and make certain that the Locking section shows locking
 
 If the query does not show lockingEnabled=N DO NOT CONTINUE with the next step, if you do all your data will be erased.
 
-3. msedutil-cli --reverttper {SIDpassword} {drive}
+3. sedutil-cli --reverttper {SIDpassword} {drive}
 
 When this is finished the drive will be in a non-opal managed state.  This would allow you to do anything that you could have done before starting OPAL management under OPAL.  You can also reinitiate OPAL management if you wish.
