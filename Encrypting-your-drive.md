@@ -1,6 +1,6 @@
 
 **Warning**  
-See the [Remove OPAL](https://github.com/Drive-Trust-Alliance/sedutil/wiki/Remove-OPAL) page for instructions on returning the drive to a non-OPAL managed state.  If you just want to turn off the locking and PBA see the steps at the end of this page.
+See the [Remove OPAL](https://github.com/bcarmo-caio/sedutil/wiki/Remove-OPAL) page for instructions on returning the drive to a non-OPAL managed state.  If you just want to turn off the locking and PBA see the steps at the end of this page.
 
  
 
@@ -12,9 +12,9 @@ Download the PBA for a [BIOS](https://github.com/Drive-Trust-Alliance/exec/blob/
 
 **Optional but highly recommended:**
 
-[Test the PBA on your machine](https://github.com/Drive-Trust-Alliance/sedutil/wiki/Test-the-PBA)
+[Test the PBA on your machine](https://github.com/bcarmo-caio/sedutil/wiki/Test-the-PBA)
 
-[Prepare and test the rescue image](https://github.com/Drive-Trust-Alliance/sedutil/wiki/Test-the-Rescue-system)
+[Prepare and test the rescue image](https://github.com/bcarmo-caio/sedutil/wiki/Test-the-Rescue-system)
 
  
 
