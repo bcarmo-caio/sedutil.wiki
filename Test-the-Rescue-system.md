@@ -1,6 +1,6 @@
 To test the Rescue image on your machine you will need the Rescue image and a USB stick/thumb drive.
 
-Print out a copy of this page and the [Encrypting Page](https://github.com/Drive-Trust-Alliance/sedutil/wiki/Encrypting-your-drive) for reference.
+Print out a copy of this page and the [Encrypting Page](https://github.com/bcarmo-caio/sedutil/wiki/Encrypting-your-drive) for reference.
 
 Download the [Rescue Image](https://github.com/Drive-Trust-Alliance/exec/blob/master/Rescue.img.gz?raw=true)
 
@@ -18,7 +18,7 @@ Boot the USB stick, you should be booted into a linux root shell.  The image is 
     sedutil-cli –-scan
     sedutil-cli –-query /dev/sda <== chose an OPAL compliant device
 
-You should see output similar to the [example output](https://github.com/Drive-Trust-Alliance/sedutil/wiki/Sample-Output).
+You should see output similar to the [example output](https://github.com/bcarmo-caio/sedutil/wiki/Sample-Output).
 
 You can either activate the locking while running on the rescue disk or reboot and activate it on your real OS.
 
